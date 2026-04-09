@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "experiment_name": "experiment_gpt_oss_120b_qwen3_14b_v1",
+  "seed": 20260813,
+  "datasets": {
+    "PrOntoQA": "data/PrOntoQA/dev.json",
+    "ProofWriter": "data/ProofWriter/dev.json",
+    "LogicalDeduction": "data/LogicalDeduction/dev.json"
+  },
+  "mixed_manifest": "data/manifests/mixed_seed_20260813.json",
+  "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3-14b"
+  ],
+  "strategies": [
+    "fixed_prolog",
+    "fixed_prover9",
+    "fixed_z3",
+    "uniform_random",
+    "llm_task_matched"
+  ],
+  "temperature": 0.0,
+  "max_translation_tokens": 16384,
+  "max_selection_tokens": 4096,
+  "request_timeout_seconds": 600,
+  "solver_timeout_seconds": {"prolog": 60, "prover9": 60, "z3": 30},
+  "max_retries": 5,
+  "random_matching_seed": 20260813,
+  "raw_response_dir": "artifacts/raw_responses",
+  "results_dir": "results/experiment_gpt_oss_120b_qwen3_14b_v1"
+}

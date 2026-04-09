@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logicmatch"
+version = "0.1.0"
+description = "Reproducible task-matched logic solver experiments for logical QA"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["z3-solver==4.15.3.0"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.1"]
+
+[project.scripts]
+logicmatch = "logicmatch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

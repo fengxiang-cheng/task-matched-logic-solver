@@ -1,0 +1,11 @@
+.DS_Store
+.pytest_cache/
+.tools/
+.venv/
+.vscode/
+artifacts/
+bootstrap-lock.json
+data/
+results/
+src/*.egg-info/
+__pycache__/
