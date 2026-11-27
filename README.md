@@ -1,6 +1,6 @@
 # LogicMatch
 
-This repository contains the experimental code for *Task-Matched Logic Solvers for LLMs: Toward Explainable AI* by Fengxiang Cheng and Wei Wang, accepted by *Topoi*.
+This repository contains the experimental code for [*Task-Matched Logic Solvers for LLMs: Toward Explainable AI*](https://doi.org/10.1007/s11245-026-10431-4) by Fengxiang Cheng and Wei Wang, published in *Topoi* 45 (4):1045-1057 (2026).
 
 ## Introduction
 
